@@ -1,0 +1,445 @@
+{
+  "monthly_trend": [
+    {
+      "order_month": "2023-01",
+      "revenue": 752.86,
+      "profit": 148.73
+    },
+    {
+      "order_month": "2023-02",
+      "revenue": 11258.99,
+      "profit": 2770.68
+    },
+    {
+      "order_month": "2023-03",
+      "revenue": 12534.19,
+      "profit": 3485.03
+    },
+    {
+      "order_month": "2023-04",
+      "revenue": 23997.74,
+      "profit": 6934.69
+    },
+    {
+      "order_month": "2023-05",
+      "revenue": 30248.58,
+      "profit": 8299.08
+    },
+    {
+      "order_month": "2023-06",
+      "revenue": 50257.8,
+      "profit": 14916.79
+    },
+    {
+      "order_month": "2023-07",
+      "revenue": 37921.64,
+      "profit": 10742.44
+    },
+    {
+      "order_month": "2023-08",
+      "revenue": 57613.77,
+      "profit": 16666.34
+    },
+    {
+      "order_month": "2023-09",
+      "revenue": 42924.93,
+      "profit": 11694.7
+    },
+    {
+      "order_month": "2023-10",
+      "revenue": 56053.02,
+      "profit": 16370.23
+    },
+    {
+      "order_month": "2023-11",
+      "revenue": 237861.19,
+      "profit": 65242.79
+    },
+    {
+      "order_month": "2023-12",
+      "revenue": 247641.45,
+      "profit": 71295.1
+    },
+    {
+      "order_month": "2024-01",
+      "revenue": 62649.44,
+      "profit": 16852.62
+    },
+    {
+      "order_month": "2024-02",
+      "revenue": 81761.63,
+      "profit": 23451.32
+    },
+    {
+      "order_month": "2024-03",
+      "revenue": 121320.56,
+      "profit": 32257.07
+    },
+    {
+      "order_month": "2024-04",
+      "revenue": 148435.24,
+      "profit": 41666.11
+    },
+    {
+      "order_month": "2024-05",
+      "revenue": 145678.84,
+      "profit": 39109.03
+    },
+    {
+      "order_month": "2024-06",
+      "revenue": 109586.42,
+      "profit": 30767.84
+    },
+    {
+      "order_month": "2024-07",
+      "revenue": 149981.11,
+      "profit": 39119.29
+    },
+    {
+      "order_month": "2024-08",
+      "revenue": 179743.11,
+      "profit": 53045.33
+    },
+    {
+      "order_month": "2024-09",
+      "revenue": 161573.61,
+      "profit": 45525.95
+    },
+    {
+      "order_month": "2024-10",
+      "revenue": 225115.64,
+      "profit": 64080.6
+    },
+    {
+      "order_month": "2024-11",
+      "revenue": 361757.72,
+      "profit": 101599.72
+    },
+    {
+      "order_month": "2024-12",
+      "revenue": 360246.28,
+      "profit": 102676.76
+    },
+    {
+      "order_month": "2025-01",
+      "revenue": 202080.25,
+      "profit": 59761.6
+    },
+    {
+      "order_month": "2025-02",
+      "revenue": 204455.92,
+      "profit": 59005.41
+    },
+    {
+      "order_month": "2025-03",
+      "revenue": 228721.27,
+      "profit": 64730.42
+    },
+    {
+      "order_month": "2025-04",
+      "revenue": 185779.16,
+      "profit": 53313.03
+    },
+    {
+      "order_month": "2025-05",
+      "revenue": 181029.4,
+      "profit": 50304.61
+    },
+    {
+      "order_month": "2025-06",
+      "revenue": 189304.49,
+      "profit": 54561.37
+    },
+    {
+      "order_month": "2025-07",
+      "revenue": 192101.95,
+      "profit": 54452.28
+    },
+    {
+      "order_month": "2025-08",
+      "revenue": 151882.73,
+      "profit": 40773.75
+    },
+    {
+      "order_month": "2025-09",
+      "revenue": 186357.54,
+      "profit": 53322.95
+    },
+    {
+      "order_month": "2025-10",
+      "revenue": 183177.46,
+      "profit": 52148.55
+    },
+    {
+      "order_month": "2025-11",
+      "revenue": 423025.69,
+      "profit": 118883.08
+    },
+    {
+      "order_month": "2025-12",
+      "revenue": 352557.21,
+      "profit": 100283.8
+    }
+  ],
+  "margin_by_subcat": [
+    {
+      "sub_category": "Labels",
+      "total_revenue": 16989.73,
+      "total_profit": 11447.91,
+      "profit_margin_pct": 67.4
+    },
+    {
+      "sub_category": "Art",
+      "total_revenue": 40209.55,
+      "total_profit": 24958.5,
+      "profit_margin_pct": 62.1
+    },
+    {
+      "sub_category": "Accessories",
+      "total_revenue": 94665.41,
+      "total_profit": 53466.46,
+      "profit_margin_pct": 56.5
+    },
+    {
+      "sub_category": "Binders",
+      "total_revenue": 33279.63,
+      "total_profit": 17104.99,
+      "profit_margin_pct": 51.4
+    },
+    {
+      "sub_category": "Paper",
+      "total_revenue": 20562.93,
+      "total_profit": 9455.08,
+      "profit_margin_pct": 46.0
+    },
+    {
+      "sub_category": "Furnishings",
+      "total_revenue": 83665.66,
+      "total_profit": 33916.55,
+      "profit_margin_pct": 40.5
+    },
+    {
+      "sub_category": "Storage",
+      "total_revenue": 122471.54,
+      "total_profit": 45402.32,
+      "profit_margin_pct": 37.1
+    },
+    {
+      "sub_category": "Bookcases",
+      "total_revenue": 281159.36,
+      "total_profit": 96818.84,
+      "profit_margin_pct": 34.4
+    },
+    {
+      "sub_category": "Chairs",
+      "total_revenue": 256525.95,
+      "total_profit": 83695.34,
+      "profit_margin_pct": 32.6
+    },
+    {
+      "sub_category": "Copiers",
+      "total_revenue": 2302764.1,
+      "total_profit": 668161.61,
+      "profit_margin_pct": 29.0
+    },
+    {
+      "sub_category": "Phones",
+      "total_revenue": 686995.03,
+      "total_profit": 182047.41,
+      "profit_margin_pct": 26.5
+    },
+    {
+      "sub_category": "Machines",
+      "total_revenue": 1177087.29,
+      "total_profit": 259768.71,
+      "profit_margin_pct": 22.1
+    },
+    {
+      "sub_category": "Tables",
+      "total_revenue": 481012.65,
+      "total_profit": 94015.37,
+      "profit_margin_pct": 19.5
+    }
+  ],
+  "regional": [
+    {
+      "region": "South",
+      "revenue": 1523542.8,
+      "profit": 427439.18,
+      "revenue_rank": 1
+    },
+    {
+      "region": "East",
+      "revenue": 1399940.34,
+      "profit": 398934.53,
+      "revenue_rank": 2
+    },
+    {
+      "region": "West",
+      "revenue": 1373762.94,
+      "profit": 386667.7,
+      "revenue_rank": 3
+    },
+    {
+      "region": "Central",
+      "revenue": 1300142.75,
+      "profit": 367217.68,
+      "revenue_rank": 4
+    }
+  ],
+  "discount_vs_margin": [
+    {
+      "discount_bucket": "0%",
+      "line_items": 7614,
+      "avg_margin_pct": 46.3,
+      "total_revenue": 3113573.12
+    },
+    {
+      "discount_bucket": "1-10%",
+      "line_items": 2972,
+      "avg_margin_pct": 40.7,
+      "total_revenue": 1051423.38
+    },
+    {
+      "discount_bucket": "11-20%",
+      "line_items": 3734,
+      "avg_margin_pct": 35.3,
+      "total_revenue": 1248842.29
+    },
+    {
+      "discount_bucket": "21%+",
+      "line_items": 745,
+      "avg_margin_pct": 23.5,
+      "total_revenue": 183550.04
+    }
+  ],
+  "return_rate": [
+    {
+      "category": "Office Supplies",
+      "total_line_items": 7083,
+      "returns": 219,
+      "return_rate_pct": 3.1
+    },
+    {
+      "category": "Technology",
+      "total_line_items": 5396,
+      "returns": 152,
+      "return_rate_pct": 2.8
+    },
+    {
+      "category": "Furniture",
+      "total_line_items": 3036,
+      "returns": 79,
+      "return_rate_pct": 2.6
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": "CUST-01113",
+      "region": "South",
+      "segment": "Consumer",
+      "order_count": 10,
+      "lifetime_value": 16624.55,
+      "avg_order_value": 1662.45
+    },
+    {
+      "customer_id": "CUST-00429",
+      "region": "East",
+      "segment": "Home Office",
+      "order_count": 10,
+      "lifetime_value": 15873.78,
+      "avg_order_value": 1587.38
+    },
+    {
+      "customer_id": "CUST-00374",
+      "region": "Central",
+      "segment": "Consumer",
+      "order_count": 13,
+      "lifetime_value": 14660.73,
+      "avg_order_value": 1127.75
+    },
+    {
+      "customer_id": "CUST-01009",
+      "region": "East",
+      "segment": "Consumer",
+      "order_count": 10,
+      "lifetime_value": 14660.38,
+      "avg_order_value": 1466.04
+    },
+    {
+      "customer_id": "CUST-00314",
+      "region": "West",
+      "segment": "Home Office",
+      "order_count": 12,
+      "lifetime_value": 14649.93,
+      "avg_order_value": 1220.83
+    },
+    {
+      "customer_id": "CUST-00764",
+      "region": "South",
+      "segment": "Corporate",
+      "order_count": 15,
+      "lifetime_value": 13908.3,
+      "avg_order_value": 927.22
+    },
+    {
+      "customer_id": "CUST-00136",
+      "region": "West",
+      "segment": "Corporate",
+      "order_count": 13,
+      "lifetime_value": 13875.79,
+      "avg_order_value": 1067.37
+    },
+    {
+      "customer_id": "CUST-00474",
+      "region": "South",
+      "segment": "Corporate",
+      "order_count": 8,
+      "lifetime_value": 13469.8,
+      "avg_order_value": 1683.72
+    },
+    {
+      "customer_id": "CUST-00833",
+      "region": "East",
+      "segment": "Consumer",
+      "order_count": 12,
+      "lifetime_value": 13218.08,
+      "avg_order_value": 1101.51
+    },
+    {
+      "customer_id": "CUST-00064",
+      "region": "South",
+      "segment": "Home Office",
+      "order_count": 8,
+      "lifetime_value": 13174.51,
+      "avg_order_value": 1646.81
+    }
+  ],
+  "segment_summary": [
+    {
+      "segment": "Corporate",
+      "revenue": 1945458.6,
+      "profit": 552584.01,
+      "customers": 405
+    },
+    {
+      "segment": "Home Office",
+      "revenue": 1866896.65,
+      "profit": 525720.05,
+      "customers": 420
+    },
+    {
+      "segment": "Consumer",
+      "revenue": 1785033.58,
+      "profit": 501955.03,
+      "customers": 373
+    }
+  ],
+  "kpis": {
+    "total_revenue": 5597388.83,
+    "total_profit": 1580259.09,
+    "total_orders": 8861,
+    "total_customers": 1198,
+    "overall_margin_pct": 28.2
+  }
+}
